@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to use Mizan</title>
+<style>
+:root{--brand:#0D7F7A;--light:#14C2B5;--sun:#FFC83D}
+body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;color:#1e293b;background:#f8fafc}
+header{background:linear-gradient(135deg,#14C2B5,#0FA39A 50%,#0B7C77);color:#fff;padding:28px 24px}
+header h1{margin:0;font-size:30px} header p{margin:4px 0 0;opacity:.9}
+main{max-width:820px;margin:0 auto;padding:8px 24px 48px}
+main>h1:first-child{display:none}
+h2{color:var(--brand);border-bottom:2px solid #e2e8f0;padding-bottom:6px;margin-top:36px}
+h3{color:#0A6A66}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 2px #0001}
+th,td{padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:start;vertical-align:top}
+th{background:#ecfdfb;color:#0A6A66}
+code{background:#e2e8f0;padding:1px 6px;border-radius:5px}
+strong{color:#0f172a}
+h3+ol{direction:rtl;text-align:right;background:#fffbeb;border-inline-start:4px solid var(--sun);padding:14px 40px 14px 14px;border-radius:8px}
+h3:has(+ol){direction:rtl;text-align:right}
+</style></head><body>
+<header><h1>Mizan | ميزان</h1><p>Your money, in balance — user guide</p></header>
+<main><h1>Mizan | ميزان — User guide</h1>
+<p><strong>Your money, in balance.</strong> Mizan is a private, offline monthly expense manager. It works in English and Arabic and uses QAR by default, but any currency can be chosen. Your data stays on your own computer: there is no account or sign-in, and nothing is sent to the internet.</p>
+<h2>1. Install on Windows (10 or 11)</h2>
+<ol>
+<li><strong>Unzip.</strong> Right-click <code>Mizan-for-Windows.zip</code> and choose <strong>Extract All…</strong>, then <strong>Extract</strong>.</li>
+<li><strong>Install.</strong> Open the extracted <strong>Mizan for Windows</strong> folder and double-click <strong>Install Mizan</strong>.<ul>
+<li>If Windows shows <em>&quot;Windows protected your PC&quot;</em>, click <strong>More info</strong>, then <strong>Run anyway</strong>. This appears because Mizan is not from the Microsoft Store.</li>
+<li>No administrator password is needed.</li>
+</ul>
+</li>
+<li><strong>Done.</strong> A black window shows the progress and Mizan opens by itself. Press any key to close the black window.</li>
+<li><strong>Open it later</strong> from the <strong>Mizan</strong> icon on the Desktop or in the Start menu. To keep it on the taskbar, right-click its taskbar icon while it is open and choose <strong>Pin to taskbar</strong>.</li>
+</ol>
+<p>Good to know:</p>
+<ul>
+<li>Mizan opens in its own window using Microsoft Edge, which comes with Windows. Your normal Edge browsing is not affected, and clearing your browser history does <strong>not</strong> delete Mizan data.</li>
+<li><strong>Updating:</strong> install a newer zip the same way. Your data is kept.</li>
+<li><strong>Uninstalling:</strong> go to <strong>Settings → Apps → Installed apps → Mizan → Uninstall</strong>. You will be asked whether to keep your data (keeping it is the default).</li>
+</ul>
+<h3>طريقة التثبيت بالعربي</h3>
+<ol>
+<li>اضغط بالزر الأيمن على الملف المضغوط واختر <strong>Extract All</strong> ثم <strong>Extract</strong>.</li>
+<li>افتح المجلد <strong>Mizan for Windows</strong> واضغط مرتين على <strong>Install Mizan</strong>.</li>
+<li>إذا ظهرت رسالة <em>Windows protected your PC</em> اضغط <strong>More info</strong> ثم <strong>Run anyway</strong>.</li>
+<li>سيفتح ميزان تلقائيًا، وبعد ذلك افتحه من أيقونة <strong>Mizan</strong> على سطح المكتب أو من قائمة ابدأ.</li>
+</ol>
+<h2>1b. Install on Mac (macOS 11 or newer)</h2>
+<ol>
+<li><strong>Unzip.</strong> Double-click <code>Mizan-for-Mac.zip</code>. A <strong>Mizan for Mac</strong> folder appears.</li>
+<li><strong>Install.</strong> Drag <strong>Mizan</strong> (the turquoise scale icon) into your <strong>Applications</strong> folder.</li>
+<li><strong>Open it the first time.</strong> Open Mizan from Applications or Launchpad.<ul>
+<li>macOS will say it <em>&quot;can&#39;t verify&quot;</em> Mizan, because it is not from the App Store. Click <strong>Done</strong>.</li>
+<li>Open <strong>System Settings → Privacy &amp; Security</strong>. Scroll down to the message about Mizan and click <strong>Open Anyway</strong>, then enter your Mac password. You only do this once.</li>
+<li>On older macOS versions you can instead right-click Mizan and choose <strong>Open</strong>.</li>
+</ul>
+</li>
+<li><strong>Keep it handy.</strong> Drag Mizan from Applications onto your Dock.</li>
+</ol>
+<p>Good to know:</p>
+<ul>
+<li>Mizan opens in its own window using Google Chrome, Microsoft Edge or Brave if you have one of them; otherwise it uses Safari. Chrome or Edge is recommended.</li>
+<li><strong>Updating:</strong> drag the new Mizan into Applications and choose <strong>Replace</strong>. Your data is kept.</li>
+<li><strong>Uninstalling:</strong> drag Mizan from Applications to the Trash. Your data stays in <code>~/Library/Application Support/Mizan</code> until you delete that folder.</li>
+</ul>
+<h2>2. First start</h2>
+<p>On the <strong>Welcome to Mizan</strong> screen:</p>
+<ol>
+<li><strong>Choose language and currency.</strong> You can change both later in Settings.</li>
+<li><strong>Enter opening balances</strong> for your accounts, such as Cash and Bank account. Use what is in them today.</li>
+<li><strong>Optional:</strong> tick <strong>Add sample data</strong> to try the app with example entries. You can erase it later.</li>
+<li>Click <strong>Start using Mizan</strong>.</li>
+</ol>
+<h2>3. Everyday use</h2>
+<p><strong>Add a transaction.</strong> Click <strong>+ Add transaction</strong>, which is on the Dashboard and the Transactions page. Choose the type, the amount, the category, the account and the date, then click <strong>Save</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Expense</td>
+<td>Money you spent (groceries, fuel, bills)</td>
+</tr>
+<tr>
+<td>Income</td>
+<td>Money you received (salary, gifts, refunds)</td>
+</tr>
+<tr>
+<td>Transfer</td>
+<td>Moving money between your own accounts, e.g. bank → cash</td>
+</tr>
+<tr>
+<td>Debt: money in / out</td>
+<td>Borrowing, lending, or paying a debt back</td>
+</tr>
+<tr>
+<td>Save to goal / Withdraw from goal</td>
+<td>Putting money aside for a goal, or taking it out</td>
+</tr>
+</tbody></table>
+<p><strong>Fix a mistake.</strong> Click any transaction to edit or delete it.</p>
+<p><strong>Change month.</strong> Use the <strong>‹ ›</strong> arrows next to the month name.</p>
+<h2>4. The screens</h2>
+<ul>
+<li><strong>Dashboard:</strong> this month at a glance:<ul>
+<li>total income, total spent and what remains</li>
+<li>average daily spend and a projected month-end spend</li>
+<li>a daily spending chart and spending by category</li>
+<li>budget progress and the latest transactions</li>
+</ul>
+</li>
+<li><strong>Transactions:</strong> every entry, with a search box (finds notes, categories, accounts and amounts) and filters by type and account.</li>
+<li><strong>Accounts:</strong> cash, bank accounts, debit and credit cards with their live balances. For a credit card, enter what you owe as a positive number. Accounts you no longer use can be archived.</li>
+<li><strong>Categories:</strong> ready-made categories such as Groceries, Housing and Salary. Add your own with an icon and colour. Categories in use are archived rather than deleted, so old entries stay correct.</li>
+<li><strong>Budgets:</strong> set an overall monthly limit and a limit per category. Bars turn yellow, then red, as you get close to or go over a limit. <strong>Copy last month</strong> saves retyping.</li>
+<li><strong>Debts:</strong> loans, instalment plans, credit-card balances and personal money borrowed or lent.<ul>
+<li>See <strong>Total I owe</strong> and <strong>Total owed to me</strong>.</li>
+<li>Click <strong>Record payment</strong> to log a payment.</li>
+<li>Mizan estimates the payoff date.</li>
+</ul>
+</li>
+<li><strong>Goals:</strong> savings targets such as a trip, a bike or an emergency fund, with a progress bar and an optional target date.</li>
+<li><strong>Recurring:</strong> enter rent, salary or phone bills once with how often they repeat. Mizan adds them automatically when they are due. You can also <strong>skip</strong> one period.</li>
+<li><strong>Reports:</strong> charts of the last 6 months, a breakdown by category and the top 10 expenses. Click <strong>Export transactions (CSV)</strong> to open the data in Excel.</li>
+<li><strong>Settings:</strong> language (English / العربية), theme (Light, Dark, System), currency, backups and <strong>Erase all data</strong>.</li>
+</ul>
+<h2>5. Keep your data safe — backups</h2>
+<p>Mizan keeps your data only on this computer. If the computer breaks or is reset, the data is gone unless you have a backup.</p>
+<ol>
+<li>Go to <strong>Settings → Backup → Export backup (JSON)</strong> about once a month. Mizan reminds you after 30 days.</li>
+<li>Save the file somewhere safe, such as OneDrive, Google Drive, a USB stick or an email to yourself.</li>
+<li><strong>Moving to a new computer:</strong> install Mizan there, then <strong>Settings → Import backup</strong> and choose the file.<ul>
+<li><strong>Merge</strong> adds the backup to what is already there.</li>
+<li><strong>Replace</strong> wipes the current data and loads the backup.</li>
+</ul>
+</li>
+</ol>
+<p>Backups are plain files and are not password-protected, so keep them private.</p>
+<h2>6. Questions</h2>
+<p><strong>Does it need the internet?</strong> No. Mizan works fully offline.</p>
+<p><strong>Can others see my data?</strong> No. Mizan only listens to your own computer, and nothing is uploaded.</p>
+<p><strong>Can I use it on my phone too?</strong> Each device keeps its own data. To move data between devices, use a backup file.</p>
+<p><strong>Mizan does not open.</strong></p>
+<ul>
+<li>Wait a few seconds and click the icon again.</li>
+<li>If it still does not open, run <strong>Install Mizan</strong> again. Your data is kept.</li>
+<li>On Windows, Mizan needs Microsoft Edge, which is included with Windows 10 and 11. Google Chrome also works.</li>
+<li>On a Mac, check that you clicked <strong>Open Anyway</strong> in System Settings → Privacy &amp; Security (see 1b).</li>
+</ul>
+<p><strong>The black window says &quot;Installation failed&quot;.</strong> Send a photo of the message to the person who gave you Mizan.</p>
+</main></body></html>
