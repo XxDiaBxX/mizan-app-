@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/mizan-app-/sw.js', { scope: '/mizan-app-/' })})}
